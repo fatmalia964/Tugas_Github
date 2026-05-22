@@ -1,0 +1,382 @@
+/* Reset Dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: #fcfaf2; 
+  color: #434a42;
+  line-height: 1.6;
+}
+
+header {
+  height: 250px;
+  background-image: url("header.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  background: rgba(138, 166, 138, 0.9); 
+  padding: 10px 40px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  text-shadow: none; 
+}
+
+header p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  background: rgba(88, 129, 87, 0.9); 
+  padding: 8px 30px;
+  border-radius: 50px;
+  text-shadow: none; 
+}
+
+/* Navigasi - Berada di tengah sesuai soal No. 2 */
+nav {
+  background-color: #a3b18a;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center; 
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 18px 30px;
+  display: block;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #7b8d6a;
+}
+
+nav ul li a.aktif {
+  background-color: #588157; 
+}
+
+/* Main Layout - Flexbox */
+main {
+  display: flex;
+  max-width: 1150px;
+  margin: 40px auto;
+  gap: 25px;
+  padding: 0 20px;
+}
+
+/* Konten Utama - No. 3 */
+.konten {
+  flex: 3;
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.konten h2 {
+  color: #588157;
+  margin-bottom: 20px;
+  border-left: 5px solid #a3b18a;
+  padding-left: 15px;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  background-color: #e9edc9; 
+  padding: 25px;
+  border-radius: 15px;
+  height: fit-content;
+}
+
+.sidebar h3 {
+  margin-bottom: 15px;
+  color: #588157;
+}
+
+.sidebar img {
+  width: 100%; 
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* CSS KHUSUS HALAMAN ABOUT (Visi, Misi, Statistik) */
+
+.about-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.visi-misi-section {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px; 
+    text-align: center;
+}
+
+.kolom {
+    flex: 1;
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 20px; 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s ease; 
+}
+
+.kolom:hover {
+    transform: translateY(-5px); 
+}
+
+.kolom h2.biru-tua {
+    color: #588157; 
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.statistik-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    border-top: 2px dashed #ccd5ae;
+    padding-top: 20px; 
+    margin-top: 0; 
+}
+
+.stat-item {
+    text-align: center;
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 20px; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s ease;
+    border: 1px solid #f0f0f0; 
+}
+
+.stat-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stat-item h3 {
+    font-size: 2.8rem;
+    color: #588157; 
+    margin: 10px 0;
+    font-weight: 800;
+}
+
+.icon-stat {
+    font-size: 3rem;
+    margin-bottom: 5px;
+}
+
+.stat-item p {
+    font-size: 0.95rem;
+    color: #434a42; 
+    font-weight: 500;
+}
+
+/* ============================================================ */
+
+/* ============================================================ */
+/* CSS KHUSUS HALAMAN SERVICES (Layanan & Shop by Pet) */
+/* ============================================================ */
+
+.service-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 20px auto; /* Jarak atas diperkecil */
+    padding: 0 20px;
+}
+
+.service-intro {
+    margin-bottom: 30px;
+}
+
+.biru-tua-besar {
+    color: #588157; /* Hijau Sage Tua sesuai Gambar 3 */
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+/* Grid Layanan dengan Box Putih */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.service-card {
+    background-color: #ffffff; /* Box putih sesuai Gambar 3 */
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.icon-service {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.biru-tua {
+    color: #588157;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* Bagian Alasan Memilih Kami dengan Box Putih */
+.why-choose-us {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px dashed #ccd5ae; 
+}
+
+.judul-tengah {
+    font-size: 3rem;
+    color: #588157;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-weight: 800;
+}
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.reason-item {
+    background-color: #ffffff; /* Box putih untuk tiap alasan */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    text-align: center;
+}
+
+.reason-item h4 {
+    color: #588157;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.reason-item p {
+    font-size: 0.85rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Shop by Pet - Tetap Aesthetic */
+.shop-by-pet {
+    margin: 40px 0;
+}
+
+.pet-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.pet-circle {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #e91e63;
+    background-color: white;
+    margin: 0 auto 10px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsif */
+@media (max-width: 900px) {
+    .reasons-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+    .service-grid, .reasons-grid { grid-template-columns: 1fr; }
+}
+
+
+/* Form Styling[cite: 14] */
+form#contact {
+  margin-top: 20px;
+  background: #f9fbf9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+fieldset {
+  border: none;
+  margin-bottom: 15px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd5ae;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+button#contact-submit {
+  width: 100%;
+  padding: 15px;
+  background-color: #588157;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Footer[cite: 19] */
+footer {
+  background-color: #344e41;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
